@@ -16,8 +16,9 @@ final class MenuBarController {
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
 
         if let button = statusItem.button {
-            button.image = NSImage(systemSymbolName: "keyboard", accessibilityDescription: "Input Context Restore")
-            button.imagePosition = .imageLeading
+            button.image = nil
+            button.imagePosition = .noImage
+            button.toolTip = "Input Context Restore"
         }
 
         dashboardViewModel.bind(to: coordinator)
